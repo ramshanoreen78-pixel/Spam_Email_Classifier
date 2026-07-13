@@ -1,0 +1,14 @@
+Fastapi==0.115.14
+pandas==2.3.0
+numpy==2.3.1
+pydantic==2.11.7
+uvicorn==0.35.0
+matplotlib
+seaborn
+plotly
+streamlit 
+pickle
+string
+stopwords
+nltk
+PorterStemmer
